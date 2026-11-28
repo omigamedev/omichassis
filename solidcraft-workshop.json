@@ -6,7 +6,7 @@
   "version": "0.51.0",
   "licence": "MIT",
   "min_app_version": "0.51.0",
-  "summary": "Suspension, steering and frame parts to 3D print: ball joints, wishbones, steering knuckles, shocks, steering solved for Ackermann, and grid building blocks and brackets.",
+  "summary": "Suspension, steering and frame parts to 3D print: ball joints, wishbones, knuckles, shocks, Ackermann steering, grid blocks and brackets.",
   "category": "generators",
   "tags": [
     "rc",
